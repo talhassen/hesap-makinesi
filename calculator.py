@@ -8,7 +8,8 @@ def carp(a, b):
     return a * b
 
 def bol(a, b):
-    # Sifira bolme kontrolu eksik!
+    if b == 0:
+        raise ValueError("Sifira bolunemez!")
     return a / b
 
 if __name__ == "__main__":
